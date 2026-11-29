@@ -1390,6 +1390,18 @@
     (add-to-list 'treesit-language-source-alist
         '(yaml "https://github.com/tree-sitter-grammars/tree-sitter-yaml")))
 
+;; =======================================================================
+;; lean4
+;; objective: display syntax highlight for lean
+;; ("zenburn-cyan"     . "#93E0E3")
+;; =======================================================================
+(use-package lean4-mode
+  :commands lean4-mode
+  :straight (lean4-mode :type git
+                        :host github
+                        :repo "leanprover-community/lean4-mode"
+                        :files ("*.el" "data")))
+
 ;; ==================================================================
 ;; Print out the emacs init time in the minibuffer
 (run-with-idle-timer 1 nil
