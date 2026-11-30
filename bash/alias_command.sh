@@ -60,5 +60,6 @@ alias l.='ls -d .* --color=auto'
 
 ## disk usage
 alias duf='du -sh -- * .[^.]* 2>/dev/null | sort -hr'
+alias duf10='du -sh -- * .[^.]* 2>/dev/null | sort -hr | head -10'
 
 # project specific
