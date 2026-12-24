@@ -118,6 +118,10 @@ symlink formatter/.style.yapf "${YADF_CONFIG_DIR}" "style"
 # herdr
 symlink ./herdr/config.toml ~/.config/herdr/.
 
+##################################################
+# helix
+symlink ./helix/config.toml ~/.config/helix/.
+
 ## git config --file ~/.gitconfig
 infop "done\n"
 
